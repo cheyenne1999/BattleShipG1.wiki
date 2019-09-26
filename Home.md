@@ -16,6 +16,14 @@ Possible Screen 1
 Possible Screen 2
 ![](https://mattpickering.files.wordpress.com/2011/07/battleships1.jpg)
 
+###5. How to play a digital battleship game?
+The rules are simple.
+1. Each players has their turns to guess one location of their opponent's ship. 
+2. The time limit for each turn is 20 seconds.
+3. If the players hit one of their opponent's ships, a part of the ship will be destroyed and revealed.
+4. Splash sound will be appeared when the player guess the opponent's ship location wrongly.
+5. Player wins when all the opponent's ships is destroyed. 
+
 ###6.Resource we need to prepare for battleship(images,sounds)
 Sound Effect:
 1. [ Cannonball Splash A2 Sound Effect](https://www.fesliyanstudios.com/sp.php?i=/5448.mp3)
