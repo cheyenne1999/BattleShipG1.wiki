@@ -27,7 +27,7 @@ The rules are simple.
 4. Splash sound will be appeared when the player guess the opponent's ship location wrongly.
 5. Player wins when all the opponent's ships is destroyed. 
 
-###6.Resource we need to prepare for battleship(images,sounds)
+### 6. Resource we need to prepare for battleship(images,sounds)
 Sound Effect:
 1. [ Cannonball Splash A2 Sound Effect](https://www.fesliyanstudios.com/sp.php?i=/5448.mp3)
 2. [Ship Bombed](https://www.fesliyanstudios.com/sp.php?i=/561.mp3)
