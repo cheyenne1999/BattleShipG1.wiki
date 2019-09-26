@@ -45,3 +45,4 @@ Sound Effect:
 1. [ Cannonball Splash A2 Sound Effect](https://www.fesliyanstudios.com/sp.php?i=/5448.mp3)
 2. [Ship Bombed](https://www.fesliyanstudios.com/sp.php?i=/561.mp3)
 3. [Win Game](http://soundbible.com/1003-Ta-Da.html)
+4. [Lose Game](http://soundbible.com/1830-Sad-Trombone.html)
