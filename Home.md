@@ -19,6 +19,16 @@ Battleship is a war-themed mobile game for at least two players in which the pla
 **Possible Screen 3**
 ![](https://camo.githubusercontent.com/db320f30856af51459772f48ad093a701a8a7a87/687474703a2f2f7669676e65747465342e77696b69612e6e6f636f6f6b69652e6e65742f616476656e7475726574696d657769746866696e6e616e646a616b652f696d616765732f372f37372f53326531365f596f755f6c6f73652e706e672f7265766973696f6e2f6c61746573743f63623d3230313431313039323233343237)
 
+### 4. Description of each GUI listed in (3)
+Possible screen 1 
+It is how the game would possibly look like. There will be a grid of 10x10 labeled with numbers and alphabets. The ships will be placed inside the grid according to the liking of the player, then a square will be marked if a ship is hit. If the player missed the target, then the square will change color.
+
+Possible screen 2
+This is the winning screen of the game. If a player won the game, then this screen will be displayed to let the player know that he/she won the game.
+
+Possible screen 3
+This is the losing screen of the game. If a player lose the game, then this screen will be displayed instead to let the player know that he/she lost the game.
+
 ### 5. How to play a digital battleship game?
 The rules are simple.
 1. Each players has their turns to guess one location of their opponent's ship. 
