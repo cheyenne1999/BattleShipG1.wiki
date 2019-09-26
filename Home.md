@@ -14,8 +14,6 @@ Possible Screen 1
 ![](https://camo.githubusercontent.com/b48df8a36ed660db9078dd26e47cfe5a4e0e9b1d/687474703a2f2f636f64656c6f7665616e64626f617264732e636f6d2f696d616765732f70726f6a656374732f626174746c65736869702d38373232616239332e6a7067)
 
 Possible Screen 2
-
-Possible Screen 2
 ![](https://ak6.picdn.net/shutterstock/videos/32435056/thumb/1.jpg)
 
 Possible Screen 3
