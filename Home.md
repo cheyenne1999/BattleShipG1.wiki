@@ -19,3 +19,4 @@ Possible Screen 2
 ###6.Resource we need to prepare for battleship(images,sounds)
 Sound Effect:
 1. [ Cannonball Splash A2 Sound Effect](https://www.fesliyanstudios.com/sp.php?i=/5448.mp3)
+2. [Ship Bombed](https://www.fesliyanstudios.com/sp.php?i=/561.mp3)
